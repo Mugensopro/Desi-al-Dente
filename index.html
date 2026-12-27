@@ -3,45 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f0e8">
+<meta name="description" content="Desi al Dente, cocina por encargo de Chef Carlos Verduzco. Tú lo imaginas, nosotros lo preparamos.">
 <title>Desi al Dente | By Chef Carlos Verduzco</title>
 <style>
-:root{--gold:#d2ad62;--bg:#11100e;--panel:#1b1915;--cream:#f4ecdc}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,serif;line-height:1.6}
-header{padding:54px 20px 38px;text-align:center;background:linear-gradient(#090909c9,#090909e8),url('portada-desi-al-dente.png') center/cover}
-h1{color:var(--gold);font-size:clamp(2.5rem,7vw,4.5rem);letter-spacing:.06em;margin:0}
-header p{margin:4px 0;color:#f5e6c2}header .slogan{font-style:italic;font-size:1.25rem;color:var(--gold);margin-top:18px}
-main{max-width:1050px;margin:auto;padding:28px 18px 55px}
-.lead{text-align:center;max-width:760px;margin:0 auto 34px}
-h2{color:var(--gold);font-size:1.65rem;border-bottom:1px solid #80652e;padding-bottom:8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-section{background:var(--panel);border:1px solid #8f7137;border-radius:12px;padding:20px}
-ul{padding-left:20px;margin-bottom:0}li{margin:5px 0}
-.cta{text-align:center;border:1px solid var(--gold);padding:28px;margin-top:28px;border-radius:12px}
-a{color:var(--gold)}.whatsapp{display:inline-block;background:var(--gold);color:#17130a;text-decoration:none;padding:12px 22px;border-radius:30px;font-weight:bold;margin-top:8px}
-footer{text-align:center;padding:22px;color:#c7b894;border-top:1px solid #5c4926}
+:root{--paper:#f5f1e9;--white:#fffdf9;--ink:#29251f;--muted:#756d61;--gold:#b99a64;--champagne:#d9c69f;--line:#e7dece;--dark:#302a22}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+.hero{min-height:440px;display:grid;place-items:center;text-align:center;padding:72px 20px 64px;position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(250,247,240,.83),rgba(245,241,233,.94)),url('portada-desi-al-dente.png') center/cover;color:var(--ink)}
+.hero:before,.hero:after{content:"";position:absolute;inset:22px;border:1px solid rgba(185,154,100,.42);pointer-events:none}.hero:after{inset:30px;border-color:rgba(185,154,100,.2)}
+.hero-inner{position:relative;z-index:1;max-width:850px}.monogram{font-size:12px;letter-spacing:.42em;color:var(--gold);text-transform:uppercase;margin:0 0 12px}.brand{font-size:clamp(2.65rem,8vw,5.4rem);line-height:1.05;letter-spacing:.075em;font-weight:normal;color:#302a22;margin:0;text-transform:uppercase}.byline{font:11px/1.6 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#76664a;margin:16px 0 0}.ornament{display:flex;align-items:center;gap:13px;justify-content:center;margin:25px auto 18px;color:var(--gold)}.ornament:before,.ornament:after{content:"";width:66px;height:1px;background:var(--champagne)}.slogan{font-size:clamp(17px,3vw,23px);font-style:italic;color:#5b5041;margin:0}
+main{max-width:1120px;margin:auto;padding:0 22px 72px}.intro{text-align:center;max-width:800px;margin:0 auto;padding:58px 0 36px}.eyebrow{font:10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:bold}.intro h2,.cta h2{font-size:clamp(27px,4vw,38px);font-weight:normal;line-height:1.2;margin:12px 0 16px;color:var(--dark)}.intro p{font-size:16px;color:var(--muted);margin:0;line-height:1.9}
+.catalog-heading{display:flex;align-items:center;gap:18px;margin:12px 0 22px}.catalog-heading:before,.catalog-heading:after{content:"";height:1px;background:var(--line);flex:1}.catalog-heading span{font:10px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.category{background:var(--white);border:1px solid var(--line);border-radius:3px;padding:23px 25px;box-shadow:0 7px 24px rgba(60,48,30,.035);transition:transform .2s,border-color .2s}.category:hover{transform:translateY(-2px);border-color:var(--champagne)}.category h3{font-size:22px;font-weight:normal;color:#8d7043;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}ul{padding-left:19px;margin:0;color:#5f584e}li{padding:3px 0;font-size:14px}li::marker{color:var(--gold)}
+.cta{margin:36px auto 0;padding:39px 24px;text-align:center;background:#eee7d9;border:1px solid var(--champagne);max-width:850px}.cta p{max-width:620px;margin:0 auto 18px;color:#6c6255;font-size:14px}.whatsapp{display:inline-block;background:var(--dark);color:#fffaf0;text-decoration:none;padding:13px 24px;border:1px solid var(--gold);border-radius:2px;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:background .2s}.whatsapp:hover{background:#554633}.small{font:11px Arial,sans-serif;color:#887e70!important;margin-top:17px!important}
+footer{background:#302a22;color:#d8c9aa;text-align:center;padding:27px 18px;font:10px/1.9 Arial,sans-serif;letter-spacing:.13em}footer strong{display:block;font:19px Georgia,serif;letter-spacing:.17em;color:#e5d5b4;margin-bottom:4px}footer em{font:italic 14px Georgia,serif;letter-spacing:0;color:#eee5d5}
+@media(max-width:650px){.hero{min-height:370px;padding:58px 18px}.hero:before{inset:13px}.hero:after{inset:20px}.grid{grid-template-columns:1fr}.category{padding:20px}.intro{padding:45px 0 28px}main{padding-left:16px;padding-right:16px}.cta{padding:31px 18px}}
 </style>
 </head>
 <body>
-<header>
-<h1>DESI AL DENTE</h1>
-<p>BY CHEF CARLOS VERDUZCO</p>
-<p class="slogan">“Tú lo imaginas, nosotros lo preparamos.”</p>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="monogram">Cocina por encargo</p>
+    <h1 class="brand">Desi al Dente</h1>
+    <p class="byline">By Chef Carlos Verduzco</p>
+    <div class="ornament">✧</div>
+    <p class="slogan">“Tú lo imaginas, nosotros lo preparamos.”</p>
+  </div>
 </header>
 <main>
-<div class="lead">
-<h2>Cocina de autor por encargo</h2>
-<p>Preparamos propuestas gastronómicas a tu gusto: desde platillos individuales y comidas familiares hasta menús especiales para compartir. Cuéntanos tu idea y creamos una propuesta para ti.</p>
-</div>
-<div class="grid">
-<section><h2>Especialidades de la casa</h2><ul><li>Lasañas tradicionales y especiales</li><li>Pastas horneadas</li><li>Pechugas rellenas con salsas de la casa</li><li>Medallones y cortes de carne</li><li>Costillas BBQ</li><li>Pescados y mariscos</li></ul></section>
-<section><h2>Cocina mexicana</h2><ul><li>Enchiladas en distintas salsas</li><li>Mole poblano</li><li>Chiles rellenos</li><li>Caldo de res</li><li>Guisado de res en salsa</li><li>Pollo en pipián</li><li>Tinga de pollo</li><li>Picadillo tradicional</li><li>Cochinita pibil</li><li>Rajas con crema</li></ul></section>
-<section><h2>Cocina oriental</h2><ul><li>Arroz frito</li><li>Yakimeshi</li><li>Pollo teriyaki</li><li>Chow mein</li><li>Rollitos primavera</li><li>Pollo agridulce</li><li>Res con verduras estilo oriental</li><li>Fideos salteados</li></ul></section>
-<section><h2>Guarniciones</h2><ul><li>Puré de papa horneado</li><li>Papas gratinadas o al romero</li><li>Verduras salteadas</li><li>Arroz blanco o preparado</li><li>Pasta a la crema</li><li>Vegetales al horno</li><li>Elote preparado</li><li>Frijoles de la olla o refritos</li></ul></section>
-<section><h2>Ensaladas</h2><ul><li>Ensalada César</li><li>Ensalada mediterránea</li><li>Ensalada gourmet con frutos secos</li><li>Ensalada de manzana</li><li>Ensalada de pasta</li><li>Vegetales rostizados</li><li>Ensaladas de temporada</li></ul></section>
-<section><h2>Postres</h2><ul><li>Brownies</li><li>Cheesecakes</li><li>Tiramisú</li><li>Pasteles</li><li>Flanes y panacota</li><li>Pay de limón</li><li>Postres individuales en vaso</li><li>Postres de temporada</li></ul></section>
-<section><h2>Pedidos personalizados</h2><ul><li>Comidas familiares</li><li>Menús para reuniones</li><li>Cenas especiales</li><li>Paquetes de varios tiempos</li><li>Platillos por encargo</li><li>Menús diseñados para tu ocasión</li></ul></section>
-</div>
-<div class="cta"><h2>¿Tienes algo en mente?</h2><p>Envíanos tu idea, fecha, número de personas y platillo que te gustaría. Con gusto preparamos una cotización personalizada.</p><a class="whatsapp" href="https://wa.me/523325616605">Cotizar por WhatsApp · 33 2561 6605</a><p><small>Trabajamos sobre pedido anticipado. Disponibilidad y tiempos se confirman al solicitar.</small></p></div>
+  <section class="intro">
+    <div class="eyebrow">Experiencia · Creatividad · Sabor</div>
+    <h2>Cocina hecha para tus momentos especiales</h2>
+    <p>Preparamos propuestas gastronómicas a tu gusto: desde platillos individuales y comidas familiares hasta menús especiales para compartir. Cuéntanos tu idea y creamos una propuesta para ti, cuidando cada detalle desde la preparación hasta la presentación.</p>
+  </section>
+  <div class="catalog-heading"><span>Nuestro catálogo gastronómico</span></div>
+  <div class="grid">
+    <section class="category"><h3>Especialidades de la casa</h3><ul><li>Lasañas tradicionales y especiales</li><li>Pastas horneadas</li><li>Pechugas rellenas con salsas de la casa</li><li>Medallones y cortes de carne</li><li>Costillas BBQ</li><li>Pescados y mariscos</li></ul></section>
+    <section class="category"><h3>Cocina mexicana</h3><ul><li>Enchiladas en distintas salsas</li><li>Mole poblano</li><li>Chiles rellenos</li><li>Caldo de res</li><li>Guisado de res en salsa</li><li>Pollo en pipián</li><li>Tinga de pollo</li><li>Picadillo tradicional</li><li>Cochinita pibil</li><li>Rajas con crema</li></ul></section>
+    <section class="category"><h3>Cocina oriental</h3><ul><li>Arroz frito</li><li>Yakimeshi</li><li>Pollo teriyaki</li><li>Chow mein</li><li>Rollitos primavera</li><li>Pollo agridulce</li><li>Res con verduras estilo oriental</li><li>Fideos salteados</li></ul></section>
+    <section class="category"><h3>Guarniciones</h3><ul><li>Puré de papa horneado</li><li>Papas gratinadas o al romero</li><li>Verduras salteadas</li><li>Arroz blanco o preparado</li><li>Pasta a la crema</li><li>Vegetales al horno</li><li>Elote preparado</li><li>Frijoles de la olla o refritos</li></ul></section>
+    <section class="category"><h3>Ensaladas</h3><ul><li>Ensalada César</li><li>Ensalada mediterránea</li><li>Ensalada gourmet con frutos secos</li><li>Ensalada de manzana</li><li>Ensalada de pasta</li><li>Vegetales rostizados</li><li>Ensaladas de temporada</li></ul></section>
+    <section class="category"><h3>Postres</h3><ul><li>Brownies</li><li>Cheesecakes</li><li>Tiramisú</li><li>Pasteles</li><li>Flanes y panna cotta</li><li>Pay de limón</li><li>Postres individuales en vaso</li><li>Postres de temporada</li></ul></section>
+    <section class="category"><h3>Pedidos personalizados</h3><ul><li>Comidas familiares</li><li>Menús para reuniones</li><li>Cenas especiales</li><li>Paquetes de varios tiempos</li><li>Platillos por encargo</li><li>Menús diseñados para tu ocasión</li></ul></section>
+  </div>
+  <section class="cta">
+    <div class="eyebrow">Tu idea, nuestra cocina</div>
+    <h2>¿Tienes algo en mente?</h2>
+    <p>Envíanos tu idea, fecha, número de personas y el platillo que te gustaría. Con gusto revisamos tu propuesta y preparamos una cotización personalizada. Si tienes una idea especial, también podemos crearla contigo.</p>
+    <a class="whatsapp" href="https://wa.me/523325616605?text=Hola%2C%20Chef%20Carlos.%20Quiero%20solicitar%20una%20cotizaci%C3%B3n%20con%20Desi%20al%20Dente." target="_blank" rel="noopener">Cotizar por WhatsApp · 33 2561 6605</a>
+    <p class="small">Trabajamos sobre pedido anticipado. Disponibilidad y tiempos se confirman al solicitar.</p>
+  </section>
 </main>
-<footer>DESI AL DENTE · BY CHEF CARLOS VERDUZCO<br><em>Tú lo imaginas, nosotros lo preparamos.</em></footer>
-</body></html>
+<footer><strong>DESI AL DENTE</strong>BY CHEF CARLOS VERDUZCO<br><em>Tú lo imaginas, nosotros lo preparamos.</em><br>WhatsApp 33 2561 6605</footer>
+</body>
+</html>
