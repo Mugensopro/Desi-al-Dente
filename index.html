@@ -32,6 +32,7 @@ body{
   overflow-x:hidden;
 }
 
+/* IMAGEN DE FONDO AJUSTADA A TONO APERLADO */
 .page-bg-art{
   position:fixed;
   inset:0;
@@ -41,7 +42,9 @@ body{
   background-position:center center;
   background-size:cover;
   background-repeat:no-repeat;
-  opacity:.14;
+  /* Ajuste de color y luminosidad para integrar la foto al tono perlado */
+  filter: sepia(0.35) brightness(1.1) contrast(0.85) saturate(0.5);
+  opacity:.45;
 }
 
 .hero, main, footer{
@@ -52,7 +55,7 @@ body{
 .hero{
   padding:32px 16px 28px;
   text-align:center;
-  background-color:#f5f3ee;
+  background-color:rgba(245,243,238,.85);
   border-bottom:1px solid var(--line);
 }
 .brand-stage{
@@ -512,4 +515,3 @@ updateToggleAllText();
 </script>
 </body>
 </html>
- 
