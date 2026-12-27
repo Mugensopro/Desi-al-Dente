@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f3ee">
+<meta name="theme-color" content="#f2ede2">
 <meta name="description" content="Desi al Dente, cocina por encargo de Chef Carlos Verduzco. Tú lo imaginas, nosotros lo preparamos.">
 <title>Desi al Dente | By Chef Carlos Verduzco</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,14 +12,15 @@
 <style>
 :root{
   --pearl-base:#f2ede2;
-  --pearl-card:rgba(250, 248, 245, 0.92);
-  --pearl-deep:rgba(235, 228, 214, 0.95);
+  --pearl-glass:rgba(250, 248, 245, 0.72);
+  --pearl-glass-strong:rgba(250, 248, 245, 0.88);
+  --pearl-bar:rgba(244, 239, 229, 0.78);
   --ink:#1c1917;
   --muted:#5c534a;
   --gold:#b89456;
   --gold-deep:#8c6d37;
-  --border-gold:rgba(184, 148, 86, 0.45);
-  --line:#d8ccb8;
+  --border-gold:rgba(184, 148, 86, 0.36);
+  --line:rgba(140, 109, 55, 0.18);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -44,7 +45,7 @@ body{
   background-size:cover;
   background-repeat:no-repeat;
   filter:sepia(0.28) saturate(1.15) contrast(1.06) brightness(0.98);
-  opacity:.52;
+  opacity:.58;
 }
 
 .hero, main, footer{
@@ -53,18 +54,19 @@ body{
 }
 
 .hero{
-  padding:32px 16px 28px;
+  padding:32px 16px 24px;
   text-align:center;
 }
 .brand-stage{
   position:relative;
   max-width:860px;
   margin:0 auto;
-  padding:34px 24px 30px;
+  padding:32px 22px 28px;
   border-radius:14px;
-  background:var(--pearl-card);
-  border:1.5px solid var(--border-gold);
-  box-shadow:0 12px 32px rgba(28,25,23,.08);
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
+  border:1px solid var(--border-gold);
+  box-shadow:0 12px 30px rgba(28,25,23,.06);
 }
 .logo-inner{
   display:flex;
@@ -118,23 +120,24 @@ body{
   color:#7a6a58;
 }
 .hero-note{
-  margin:16px 0 0;
+  margin:14px 0 0;
   color:#38312b;
   font-size:clamp(17px,3.2vw,21px);
   font-style:italic;
-  text-shadow:0 1px 10px rgba(250,248,245,.9);
+  text-shadow:0 1px 12px rgba(250,248,245,.95);
 }
 
 main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
 .intro{
   text-align:center;
   max-width:720px;
-  margin:26px auto 0;
-  padding:28px 22px;
+  margin:22px auto 0;
+  padding:26px 22px;
   border-radius:14px;
-  background:var(--pearl-card);
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
   border:1px solid var(--border-gold);
-  box-shadow:0 12px 32px rgba(28,25,23,.06);
+  box-shadow:0 10px 26px rgba(28,25,23,.05);
 }
 .eyebrow{
   font-family:'Montserrat',Arial,sans-serif;
@@ -151,29 +154,35 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   margin:10px 0 12px;
   color:#1c1917;
 }
-.intro p{font-size:18px;color:#5c534a;margin:0}
+.intro p{font-size:18px;color:#4a423b;margin:0}
 
+/* MENÚ FLOTANTE: SIN CAJA PESADA PARA DEJAR VER EL FONDO */
 .menu-shell{
-  margin-top:22px;
-  background:var(--pearl-card);
-  border:1px solid var(--border-gold);
-  border-radius:14px;
-  overflow:hidden;
-  box-shadow:0 14px 36px rgba(28,25,23,.07);
+  margin-top:34px;
+  background:transparent;
+  border:none;
+  border-radius:0;
+  overflow:visible;
+  box-shadow:none;
 }
 .menu-header{
   text-align:center;
-  padding:26px 20px 20px;
-  background:var(--pearl-deep);
-  border-bottom:1px solid var(--line);
+  padding:22px 20px 18px;
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
+  border:1px solid var(--border-gold);
+  border-radius:14px;
 }
 .menu-header h2{margin:0;font-size:clamp(28px,5vw,34px);color:#1c1917}
 .menu-header p{margin:6px 0 0;font-family:'Montserrat',Arial,sans-serif;font-size:12px;color:#5c534a}
 
 .filter-bar{
-  padding:16px;
-  background:rgba(250, 248, 245, 0.95);
-  border-bottom:1px solid var(--line);
+  margin-top:14px;
+  padding:14px 16px;
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
+  border:1px solid var(--border-gold);
+  border-radius:12px;
 }
 .filter-pills{
   display:grid;
@@ -184,10 +193,10 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
 }
 .pill{
   appearance:none;
-  border:1px solid #b89456;
-  background:rgba(255, 255, 255, 0.85);
+  border:1px solid rgba(184,148,86,.65);
+  background:var(--pearl-glass-strong);
   color:#38312b;
-  padding:10px;
+  padding:9px 10px;
   border-radius:8px;
   font-family:'Montserrat',Arial,sans-serif;
   font-size:11px;
@@ -201,7 +210,7 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   border-color:#b89456;
   font-weight:600;
 }
-.menu-actions{display:flex;justify-content:center;margin-top:12px}
+.menu-actions{display:flex;justify-content:center;margin-top:10px}
 .toggle-all{
   appearance:none;
   background:transparent;
@@ -216,29 +225,39 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   cursor:pointer;
 }
 
-.menu-body{padding:22px 20px 26px}
-.submenu-group{margin-bottom:26px}
+.menu-body{padding:28px 0 8px}
+.submenu-group{margin-bottom:36px}
 .submenu-group:last-child{margin-bottom:0}
 .submenu-heading{
   display:flex;
   align-items:center;
   gap:12px;
-  margin:0 0 12px;
+  margin:0 0 16px;
+  padding:4px 10px;
   font-family:'Montserrat',Arial,sans-serif;
   font-size:11px;
   letter-spacing:.18em;
   text-transform:uppercase;
-  color:#8c6d37;
+  color:#7a5d2b;
   font-weight:600;
+  text-shadow:0 1px 10px rgba(250,248,245,.95);
 }
-.submenu-heading::after{content:"";height:1px;background:var(--line);flex:1}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.submenu-heading::after{content:"";height:1px;background:rgba(140,109,55,.35);flex:1}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  align-items:start;
+}
 .category{
-  background:var(--pearl-card);
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
   border:1px solid var(--border-gold);
-  border-left:3px solid #b89456;
-  border-radius:10px;
+  border-left:2px solid #b89456;
+  border-radius:12px;
   overflow:hidden;
+  box-shadow:0 8px 22px rgba(28,25,23,.05);
 }
 .category summary{
   list-style:none;
@@ -247,46 +266,47 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   align-items:center;
   justify-content:space-between;
   gap:12px;
-  padding:15px 18px;
-  background:rgba(235, 229, 218, 0.88);
+  padding:12px 16px;
+  background:var(--pearl-bar);
   color:#1c1917;
-  font-size:21px;
+  font-size:19.5px;
   font-weight:600;
 }
 .category summary::-webkit-details-marker{display:none}
-.summary-right{display:flex;align-items:center;gap:10px}
+.summary-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .count{
   font-family:'Montserrat',Arial,sans-serif;
   font-size:10px;
   color:#8c6d37;
-  background-color:#e5dac5;
-  padding:3px 9px;
+  background:rgba(229,218,197,.85);
+  padding:2px 8px;
   border-radius:999px;
   font-weight:600;
 }
-.icon-plus{font-family:'Montserrat',Arial,sans-serif;font-size:17px;color:#8c6d37}
+.icon-plus{font-family:'Montserrat',Arial,sans-serif;font-size:16px;color:#8c6d37;transition:transform .2s ease}
 .category[open] .icon-plus{transform:rotate(45deg)}
 .category ul{
   margin:0;
-  padding:12px 20px 16px 36px;
+  padding:10px 18px 14px 32px;
   border-top:1px solid var(--line);
-  background:rgba(250, 248, 245, 0.92);
-  color:#38312b;
+  background:var(--pearl-glass-strong);
+  color:#2f2924;
 }
-.category li{padding:5px 0;font-size:17px}
+.category li{padding:4px 0;font-size:16.5px}
 .category li::marker{color:#b89456}
 
 .cta{
-  margin:30px auto 0;
-  padding:34px 24px;
+  margin:38px auto 0;
+  padding:32px 24px;
   text-align:center;
-  background:var(--pearl-card);
+  background:var(--pearl-glass);
+  backdrop-filter:blur(4px);
   border:1px solid var(--border-gold);
   border-radius:14px;
   max-width:860px;
-  box-shadow:0 12px 32px rgba(28,25,23,.06);
+  box-shadow:0 12px 30px rgba(28,25,23,.06);
 }
-.cta p{max-width:580px;margin:0 auto 20px;color:#5c534a;font-size:17.5px}
+.cta p{max-width:580px;margin:0 auto 20px;color:#4a423b;font-size:17.5px}
 .whatsapp{
   display:inline-block;
   background-color:#b89456;
@@ -302,11 +322,11 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   box-shadow:0 4px 12px rgba(184,148,86,.3);
 }
 .whatsapp:hover{background-color:#8c6d37}
-.small{font-family:'Montserrat',Arial,sans-serif;font-size:11px;color:#7a6a58;margin-top:14px}
+.small{font-family:'Montserrat',Arial,sans-serif;font-size:11px;color:#6f6152;margin-top:14px}
 
 footer{
-  background:var(--pearl-deep);
-  border-top:1px solid var(--line);
+  background:var(--pearl-glass-strong);
+  border-top:1px solid var(--border-gold);
   color:#5c534a;
   text-align:center;
   padding:28px 16px;
@@ -319,7 +339,7 @@ footer strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-
 footer em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:17px;color:#4f463e}
 
 @media(max-width:720px){
-  .grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr;gap:14px}
   .filter-pills{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 </style>
@@ -363,7 +383,7 @@ footer em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-
       <div class="submenu-group" data-group="principales">
         <h3 class="submenu-heading">Platos fuertes y cocinas</h3>
         <div class="grid">
-          <details class="category" open>
+          <details class="category">
             <summary><span class="summary-title">Especialidades de la casa</span><span class="summary-right"><span class="count">6</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
             <ul>
               <li>Lasañas tradicionales y especiales</li>
