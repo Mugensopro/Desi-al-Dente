@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#1d1813">
+<meta name="theme-color" content="#f5f3ee">
 <meta name="description" content="Desi al Dente, cocina por encargo de Chef Carlos Verduzco. Tú lo imaginas, nosotros lo preparamos.">
 <title>Desi al Dente | By Chef Carlos Verduzco</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,43 +11,41 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#1d1813;
-  --white:#fffdf9;
-  --ink:#f5efe3;
-  --muted:#dfd3bc;
-  --gold:#d4ad64;
-  --gold-light:#f3e1b8;
-  --gold-deep:#b89456;
-  --champagne:#dac7a1;
-  --line:rgba(218,199,161,.28);
-  --espresso:#251f19;
-  --espresso-soft:#352c23;
+  --pearl:#f5f3ee;
+  --pearl-soft:#faf8f5;
+  --pearl-deep:#eae5dc;
+  --ink:#1c1917;
+  --muted:#5c534a;
+  --gold:#b89456;
+  --gold-light:#d4ad64;
+  --gold-deep:#8c6d37;
+  --line:rgba(140,109,55,.22);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
   position:relative;
   margin:0;
-  background:#16120e;
+  background:var(--pearl);
   color:var(--ink);
   font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;
   line-height:1.55;
   overflow-x:hidden;
 }
 
-/* IMAGEN DE FONDO FIJA DETRÁS DE TODA LA PÁGINA */
+/* IMAGEN DE FONDO FIJA CON VELO APERLADO */
 .page-bg-art{
   position:fixed;
   inset:0;
   z-index:0;
   pointer-events:none;
   background-image:
-    radial-gradient(circle at 50% 35%, rgba(22,18,14,.22) 0%, rgba(22,18,14,.68) 100%),
+    radial-gradient(circle at 50% 35%, rgba(250,248,245,.72) 0%, rgba(245,243,238,.90) 100%),
     url('115837.jpg');
   background-position:center center;
   background-size:cover;
   background-repeat:no-repeat;
-  opacity:.62;
+  opacity:.85;
 }
 
 .hero, main, footer{
@@ -59,7 +57,7 @@ body{
 .hero{
   padding:32px 16px 28px;
   text-align:center;
-  background:linear-gradient(180deg, rgba(22,18,14,.72) 0%, rgba(22,18,14,.32) 100%);
+  background:linear-gradient(180deg, rgba(250,248,245,.88) 0%, rgba(245,243,238,.45) 100%);
   border-bottom:1px solid var(--line);
 }
 .brand-stage{
@@ -68,9 +66,10 @@ body{
   margin:0 auto;
   padding:34px 24px 30px;
   border-radius:14px;
-  background:rgba(24,19,15,.65);
-  border:1px solid rgba(218,199,161,.55);
-  box-shadow:0 20px 44px rgba(0,0,0,.35);
+  background:rgba(250,248,245,.86);
+  backdrop-filter:blur(6px);
+  border:1px solid rgba(184,148,86,.45);
+  box-shadow:0 16px 40px rgba(28,25,23,.08);
   overflow:hidden;
 }
 .logo-inner{
@@ -86,7 +85,7 @@ body{
   letter-spacing:.14em;
   line-height:1.05;
   text-transform:uppercase;
-  color:#f6e6c1;
+  color:#1c1917;
 }
 .brand-divider{
   display:flex;
@@ -100,21 +99,21 @@ body{
   content:"";
   height:1px;
   flex:1;
-  background:linear-gradient(90deg,transparent,rgba(243,225,184,.72),transparent);
+  background:linear-gradient(90deg,transparent,rgba(140,109,55,.55),transparent);
 }
 .brand-chef{
   font-family:'Montserrat',Arial,sans-serif;
   font-size:clamp(9.5px,2.2vw,11.5px);
-  font-weight:500;
+  font-weight:600;
   letter-spacing:.26em;
   text-transform:uppercase;
-  color:#f2e2be;
+  color:var(--gold-deep);
 }
 .brand-tagline{
   margin:6px 0 0;
   font-style:italic;
   font-size:clamp(20px,4.4vw,27px);
-  color:#f7ebd1;
+  color:#38312b;
 }
 .brand-kicker{
   margin:2px 0 0;
@@ -122,11 +121,11 @@ body{
   font-size:10px;
   letter-spacing:.24em;
   text-transform:uppercase;
-  color:#c9b489;
+  color:#7a6a58;
 }
 .hero-note{
   margin:16px 0 0;
-  color:#ead9b7;
+  color:#4f463e;
   font-size:clamp(17px,3.2vw,21px);
   font-style:italic;
 }
@@ -139,382 +138,21 @@ main{max-width:1040px;margin:0 auto;padding:0 18px 68px}
   margin:26px auto 0;
   padding:28px 22px;
   border-radius:14px;
-  background:rgba(24,19,15,.62);
+  background:rgba(250,248,245,.86);
+  backdrop-filter:blur(6px);
   border:1px solid var(--line);
+  box-shadow:0 10px 28px rgba(28,25,23,.05);
 }
 .eyebrow{
   font-family:'Montserrat',Arial,sans-serif;
   font-size:10px;
   letter-spacing:.24em;
   text-transform:uppercase;
-  color:var(--gold-light);
+  color:var(--gold-deep);
   font-weight:600;
 }
 .intro h2,.cta h2{
   font-size:clamp(28px,5vw,40px);
   font-weight:600;
   line-height:1.15;
-  margin:10px 0 12px;
-  color:#fff5dc;
-}
-.intro p{font-size:18px;color:var(--muted);margin:0}
-
-/* MENÚ */
-.menu-shell{
-  margin-top:22px;
-  background:rgba(24,19,15,.66);
-  border:1px solid rgba(218,199,161,.45);
-  border-radius:14px;
-  overflow:hidden;
-}
-.menu-header{
-  text-align:center;
-  padding:26px 20px 20px;
-  background:rgba(37,31,25,.76);
-  border-bottom:1px solid var(--line);
-}
-.menu-header h2{margin:0;font-size:clamp(28px,5vw,34px);color:#f6e6c1}
-.menu-header p{margin:6px 0 0;font-family:'Montserrat',Arial,sans-serif;font-size:12px;color:#d9c8a7}
-
-.filter-bar{
-  padding:16px;
-  background:rgba(29,24,19,.68);
-  border-bottom:1px solid var(--line);
-}
-.filter-pills{
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:8px;
-  max-width:740px;
-  margin:0 auto;
-}
-.pill{
-  appearance:none;
-  border:1px solid rgba(218,199,161,.4);
-  background:rgba(255,253,249,.08);
-  color:#f2e2be;
-  padding:10px;
-  border-radius:8px;
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:11px;
-  cursor:pointer;
-}
-.pill:hover,.pill.is-active{
-  background:var(--gold);
-  color:#1d1813;
-  border-color:var(--gold);
-  font-weight:600;
-}
-.menu-actions{display:flex;justify-content:center;margin-top:12px}
-.toggle-all{
-  appearance:none;
-  background:transparent;
-  border:none;
-  color:var(--gold-light);
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:11px;
-  font-weight:600;
-  letter-spacing:.08em;
-  text-transform:uppercase;
-  text-decoration:underline;
-  cursor:pointer;
-}
-
-.menu-body{padding:22px 20px 26px}
-.submenu-group{margin-bottom:26px}
-.submenu-group:last-child{margin-bottom:0}
-.submenu-heading{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  margin:0 0 12px;
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:11px;
-  letter-spacing:.18em;
-  text-transform:uppercase;
-  color:var(--gold-light);
-}
-.submenu-heading::after{content:"";height:1px;background:var(--line);flex:1}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
-.category{
-  background:rgba(29,24,19,.72);
-  border:1px solid var(--line);
-  border-left:3px solid var(--gold);
-  border-radius:10px;
-  overflow:hidden;
-}
-.category summary{
-  list-style:none;
-  cursor:pointer;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:15px 18px;
-  background:rgba(46,38,30,.66);
-  color:#f7ebd1;
-  font-size:21px;
-  font-weight:600;
-}
-.category summary::-webkit-details-marker{display:none}
-.summary-right{display:flex;align-items:center;gap:10px}
-.count{
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:10px;
-  color:#f3e1b8;
-  background:rgba(212,173,100,.18);
-  padding:3px 9px;
-  border-radius:999px;
-}
-.icon-plus{font-family:'Montserrat',Arial,sans-serif;font-size:17px;color:var(--gold-light)}
-.category[open] .icon-plus{transform:rotate(45deg)}
-.category ul{
-  margin:0;
-  padding:12px 20px 16px 36px;
-  border-top:1px solid var(--line);
-  background:rgba(20,16,12,.68);
-  color:#efe4ce;
-}
-.category li{padding:5px 0;font-size:17px}
-.category li::marker{color:var(--gold)}
-
-.cta{
-  margin:30px auto 0;
-  padding:34px 24px;
-  text-align:center;
-  background:rgba(24,19,15,.72);
-  border:1px solid rgba(218,199,161,.45);
-  border-radius:14px;
-  max-width:860px;
-}
-.cta p{max-width:580px;margin:0 auto 20px;color:var(--muted);font-size:17.5px}
-.whatsapp{
-  display:inline-block;
-  background:var(--gold);
-  color:#1d1813;
-  text-decoration:none;
-  padding:14px 26px;
-  border-radius:8px;
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:11.5px;
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-}
-.small{font-family:'Montserrat',Arial,sans-serif;font-size:11px;color:#cbbba0!important;margin-top:14px!important}
-
-footer{
-  background:rgba(20,16,12,.88);
-  border-top:1px solid var(--line);
-  color:#d8c7a7;
-  text-align:center;
-  padding:28px 16px;
-  font-family:'Montserrat',Arial,sans-serif;
-  font-size:10px;
-  line-height:1.9;
-  letter-spacing:.14em;
-}
-footer strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;color:#f2e0b6}
-footer em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:17px;color:#eee4d2}
-
-@media(max-width:720px){
-  .grid{grid-template-columns:1fr}
-  .filter-pills{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-</style>
-</head>
-<body>
-<div class="page-bg-art" aria-hidden="true"></div>
-<header class="hero">
-  <div class="brand-stage">
-    <div class="logo-inner">
-      <h1 class="brand-name">Desi al Dente</h1>
-      <div class="brand-divider"><span class="brand-chef">By Chef Carlos Verduzco</span></div>
-      <p class="brand-tagline">Tú lo imaginas, nosotros lo preparamos.</p>
-      <p class="brand-kicker">Cocina de autor por encargo</p>
-    </div>
-  </div>
-  <p class="hero-note">Una cocina, muchas posibilidades.</p>
-</header>
-<main>
-  <section class="intro">
-    <div class="eyebrow">Experiencia · Creatividad · Sabor</div>
-    <h2>Cocina hecha para tus momentos especiales</h2>
-    <p>Preparamos propuestas gastronómicas a tu gusto: desde platillos individuales y comidas familiares hasta menús especiales para compartir. Cuéntanos tu idea y creamos una propuesta para ti, cuidando cada detalle desde la preparación hasta la presentación.</p>
-  </section>
-  <section class="menu-shell" aria-label="Nuestro menú y submenús">
-    <div class="menu-header">
-      <h2>Nuestro Menú</h2>
-      <p>Filtra por sección o toca cualquier categoría para ver sus platillos.</p>
-    </div>
-    <div class="filter-bar">
-      <div class="filter-pills" role="tablist" aria-label="Filtrar categorías">
-        <button class="pill is-active" data-filter="all" type="button">Todo el menú</button>
-        <button class="pill" data-filter="principales" type="button">Cocina principal</button>
-        <button class="pill" data-filter="acompanamientos" type="button">Acompañamientos</button>
-        <button class="pill" data-filter="dulces-eventos" type="button">Postres y eventos</button>
-      </div>
-      <div class="menu-actions">
-        <button class="toggle-all" id="toggleAllBtn" type="button">Desplegar todo</button>
-      </div>
-    </div>
-    <div class="menu-body">
-      <div class="submenu-group" data-group="principales">
-        <h3 class="submenu-heading">Platos fuertes y cocinas</h3>
-        <div class="grid">
-          <details class="category" open>
-            <summary><span class="summary-title">Especialidades de la casa</span><span class="summary-right"><span class="count">6</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Lasañas tradicionales y especiales</li>
-              <li>Pastas horneadas</li>
-              <li>Pechugas rellenas con salsas de la casa</li>
-              <li>Medallones y cortes de carne</li>
-              <li>Costillas BBQ</li>
-              <li>Pescados y mariscos</li>
-            </ul>
-          </details>
-          <details class="category">
-            <summary><span class="summary-title">Cocina mexicana</span><span class="summary-right"><span class="count">10</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Enchiladas en distintas salsas</li>
-              <li>Mole poblano</li>
-              <li>Chiles rellenos</li>
-              <li>Caldo de res</li>
-              <li>Guisado de res en salsa</li>
-              <li>Pollo en pipián</li>
-              <li>Tinga de pollo</li>
-              <li>Picadillo tradicional</li>
-              <li>Cochinita pibil</li>
-              <li>Rajas con crema</li>
-            </ul>
-          </details>
-          <details class="category">
-            <summary><span class="summary-title">Cocina oriental</span><span class="summary-right"><span class="count">8</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Arroz frito</li>
-              <li>Yakimeshi</li>
-              <li>Pollo teriyaki</li>
-              <li>Chow mein</li>
-              <li>Rollitos primavera</li>
-              <li>Pollo agridulce</li>
-              <li>Res con verduras estilo oriental</li>
-              <li>Fideos salteados</li>
-            </ul>
-          </details>
-        </div>
-      </div>
-      <div class="submenu-group" data-group="acompanamientos">
-        <h3 class="submenu-heading">Guarniciones y frescos</h3>
-        <div class="grid">
-          <details class="category">
-            <summary><span class="summary-title">Guarniciones</span><span class="summary-right"><span class="count">8</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Puré de papa horneado</li>
-              <li>Papas gratinadas o al romero</li>
-              <li>Verduras salteadas</li>
-              <li>Arroz blanco o preparado</li>
-              <li>Pasta a la crema</li>
-              <li>Vegetales al horno</li>
-              <li>Elote preparado</li>
-              <li>Frijoles de la olla o refritos</li>
-            </ul>
-          </details>
-          <details class="category">
-            <summary><span class="summary-title">Ensaladas</span><span class="summary-right"><span class="count">7</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Ensalada César</li>
-              <li>Ensalada mediterránea</li>
-              <li>Ensalada gourmet con frutos secos</li>
-              <li>Ensalada de manzana</li>
-              <li>Ensalada de pasta</li>
-              <li>Vegetales rostizados</li>
-              <li>Ensaladas de temporada</li>
-            </ul>
-          </details>
-        </div>
-      </div>
-      <div class="submenu-group" data-group="dulces-eventos">
-        <h3 class="submenu-heading">Dulces y pedidos especiales</h3>
-        <div class="grid">
-          <details class="category">
-            <summary><span class="summary-title">Postres</span><span class="summary-right"><span class="count">8</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Brownies</li>
-              <li>Cheesecakes</li>
-              <li>Tiramisú</li>
-              <li>Pasteles</li>
-              <li>Flanes y panna cotta</li>
-              <li>Pay de limón</li>
-              <li>Postres individuales en vaso</li>
-              <li>Postres de temporada</li>
-            </ul>
-          </details>
-          <details class="category">
-            <summary><span class="summary-title">Pedidos personalizados</span><span class="summary-right"><span class="count">6</span><span class="icon-plus" aria-hidden="true">+</span></span></summary>
-            <ul>
-              <li>Comidas familiares</li>
-              <li>Menús para reuniones</li>
-              <li>Cenas especiales</li>
-              <li>Paquetes de varios tiempos</li>
-              <li>Platillos por encargo</li>
-              <li>Menús diseñados para tu ocasión</li>
-            </ul>
-          </details>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="cta">
-    <div class="eyebrow">Tu idea, nuestra cocina</div>
-    <h2>¿Tienes algo en mente?</h2>
-    <p>Envíanos tu idea, fecha, número de personas y el platillo que te gustaría. Con gusto revisamos tu propuesta y preparamos una cotización personalizada.</p>
-    <a class="whatsapp" href="https://wa.me/523325616605?text=Hola%2C%20Chef%20Carlos.%20Quiero%20solicitar%20una%20cotizaci%C3%B3n%20con%20Desi%20al%20Dente." target="_blank" rel="noopener">Cotizar por WhatsApp · 33 2561 6605</a>
-    <p class="small">Trabajamos sobre pedido anticipado. Disponibilidad y tiempos se confirman al solicitar.</p>
-  </section>
-</main>
-<footer>
-  <strong>DESI AL DENTE</strong>BY CHEF CARLOS VERDUZCO<br>
-  <em>Tú lo imaginas, nosotros lo preparamos.</em><br>
-  WhatsApp 33 2561 6605
-</footer>
-<script>
-const pills = document.querySelectorAll('.pill');
-const groups = document.querySelectorAll('.submenu-group');
-const toggleAllBtn = document.getElementById('toggleAllBtn');
-function getVisibleDetails(){
-  return Array.from(groups)
-    .filter(g => g.style.display !== 'none')
-    .flatMap(g => Array.from(g.querySelectorAll('details.category')));
-}
-function updateToggleAllText(){
-  const visible = getVisibleDetails();
-  const allOpen = visible.length > 0 && visible.every(d => d.open);
-  toggleAllBtn.textContent = allOpen ? 'Cerrar todo' : 'Desplegar todo';
-}
-pills.forEach(pill => {
-  pill.addEventListener('click', () => {
-    const filter = pill.dataset.filter;
-    pills.forEach(p => p.classList.toggle('is-active', p === pill));
-    groups.forEach(group => {
-      const show = (filter === 'all' || group.dataset.group === filter);
-      group.style.display = show ? '' : 'none';
-      if (show && filter !== 'all') {
-        group.querySelectorAll('details.category').forEach(d => d.open = true);
-      }
-    });
-    updateToggleAllText();
-  });
-});
-toggleAllBtn.addEventListener('click', () => {
-  const visible = getVisibleDetails();
-  const shouldOpen = !visible.every(d => d.open);
-  visible.forEach(d => d.open = shouldOpen);
-  updateToggleAllText();
-});
-document.querySelectorAll('details.category').forEach(d => {
-  d.addEventListener('toggle', updateToggleAllText);
-});
-updateToggleAllText();
-</script>
-</body>
-</html>
+  
